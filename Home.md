@@ -1,6 +1,6 @@
 # Algenta Integrations
 
-Official framework integrations for the [Algenta](https://algenta.ai) decision engine — governed
+Framework integrations for [Algenta](https://algenta.ai) — governed
 tool profiles, typed execution receipts, and policy-gated execution for the agent frameworks you
 already use. Ten packages, one shared contract, everything running against **your own self-hosted
 engine**. Apache-2.0.
